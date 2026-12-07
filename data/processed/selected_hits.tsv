@@ -1,0 +1,101 @@
+accession	organism	coverage	evalue
+ref|WP_000020199.1|	Helicobacter pylori	1.000	9.69e-72
+ref|WP_000020200.1|	Helicobacter	1.000	5.86e-71
+ref|WP_011577641.1|	Helicobacter acinonychis	1.000	1.6e-69
+ref|WP_014659640.1|	Helicobacter cetorum	1.000	2.02e-67
+ref|WP_006018196.1|	Helicobacter bizzozeronii	0.991	3.16e-55
+ref|WP_120948473.1|	Helicobacter mehlei	0.991	2.38e-54
+ref|WP_305862853.1|	Helicobacter cholecystus	0.991	7.96e-54
+ref|WP_121020272.1|	Helicobacter vulpis	0.991	9.72e-53
+ref|WP_034559732.1|	Helicobacter muridarum	1.000	1.04e-52
+ref|WP_300221226.1|	uncultured Helicobacter sp.	0.991	3.63e-52
+ref|WP_053940763.1|	Helicobacter ailurogastricus	0.991	3.63e-52
+ref|WP_072679439.1|	Arcobacter sp. LA11	0.991	3.67e-52
+ref|WP_104763134.1|	Helicobacter aurati	1.000	4.46e-52
+ref|WP_095225092.1|	Helicobacter sp. 12S02634-8	0.981	8.35e-52
+ref|WP_013023306.1|	Helicobacter mustelae	0.991	1.01e-51
+ref|WP_023948315.1|	Helicobacter fennelliae	0.991	1.9e-51
+ref|WP_095298917.1|	Helicobacter sp. 12S02232-10	0.981	1.99e-51
+ref|WP_115569967.1|	Helicobacter brantae	0.991	2.67e-51
+ref|WP_115546929.1|	Helicobacter sp. MIT 14-3879	1.000	2.78e-51
+ref|WP_104752106.1|	Helicobacter baculiformis	0.991	2.98e-51
+ref|WP_129104375.1|	Arcobacter sp. CECT 8985	0.991	4.23e-51
+ref|WP_285602437.1|	Helicobacter sp. NHP22-001	0.991	4.42e-51
+ref|WP_066340235.1|	Helicobacter enhydrae	0.991	5.27e-51
+ref|WP_295021878.1|	Sulfurimonas sp.	1.000	5.62e-51
+ref|WP_298752339.1|	uncultured Arcobacter sp.	0.991	5.82e-51
+ref|WP_095331798.1|	Helicobacter sp. 11S02596-1	0.981	7.09e-51
+ref|WP_027326812.1|	Helicobacter pametensis	0.981	7.17e-51
+ref|WP_233076987.1|	Helicobacter anatolicus	0.981	8.64e-51
+ref|WP_066389379.1|	Helicobacter himalayensis	0.991	9.4e-51
+ref|WP_200762726.1|	Nitrosophilus alvini	1.000	9.94e-51
+ref|WP_079578087.1|	Malaciobacter	0.981	1.01e-50
+ref|WP_221271152.1|	Helicobacter sp. NHP19-012	0.991	1.06e-50
+ref|WP_044419089.1|	Halarcobacter anaerophilus	0.991	1.17e-50
+ref|WP_294884924.1|	unclassified Sulfurimonas	1.000	1.29e-50
+ref|WP_099460939.1|	Campylobacter vulpis	0.991	1.3e-50
+ref|WP_115574615.1|	unclassified Helicobacter	0.991	1.52e-50
+ref|WP_138152214.1|	Arcobacter arenosus	0.981	1.63e-50
+ref|WP_129006740.1|	Arcobacter sp. CECT 8983	0.991	1.74e-50
+ref|WP_115542481.1|	Helicobacter didelphidarum	1.000	1.76e-50
+ref|WP_129089174.1|	Arcobacter sp. CECT 8989	0.991	1.82e-50
+ref|WP_147575320.1|	Campylobacter peloridis	0.991	1.93e-50
+ref|WP_095274081.1|	Helicobacter sp. 11S03491-1	0.981	1.95e-50
+ref|WP_099344892.1|	Malaciobacter marinus	0.981	2.17e-50
+ref|WP_129061740.1|	Halarcobacter mediterraneus	0.981	2.54e-50
+ref|WP_114838020.1|	Halarcobacter bivalviorum	0.981	2.65e-50
+ref|WP_099343348.1|	Arcobacteraceae	0.991	2.76e-50
+ref|WP_163533337.1|	Helicobacter suis	0.991	2.82e-50
+ref|WP_129084859.1|	Arcobacter sp. F155	0.981	2.89e-50
+ref|WP_131163898.1|	Campylobacter novaezeelandiae	0.991	3.02e-50
+ref|WP_004276452.1|	Campylobacter upsaliensis	0.991	3.52e-50
+ref|WP_101185869.1|	Malaciobacter halophilus	0.991	3.68e-50
+ref|WP_115578877.1|	Helicobacter anseris	0.991	4.06e-50
+ref|WP_039664580.1|	Campylobacter	0.991	4.29e-50
+ref|WP_129101022.1|	Arcobacter sp. F2176	0.991	4.63e-50
+ref|WP_200279765.1|	unclassified Campylobacter	0.991	4.74e-50
+ref|WP_129096803.1|	Malaciobacter mytili	1.000	4.83e-50
+ref|WP_027305641.1|	Campylobacter cuniculorum	0.991	5.77e-50
+ref|WP_158333882.1|	Campylobacter bilis	0.991	5.97e-50
+ref|WP_131235570.1|	Campylobacter coli	0.991	6.73e-50
+ref|WP_221280537.1|	Helicobacter sp. NHP19-003	0.991	6.79e-50
+ref|WP_137620688.1|	Campylobacter estrildidarum	0.991	7.43e-50
+ref|WP_005021254.1|	Helicobacter pullorum	0.991	8.19e-50
+ref|WP_139426174.1|	Campylobacter armoricus	0.991	8.57e-50
+ref|WP_021287794.1|	Sulfurimonas hongkongensis	1.000	9.85e-50
+ref|WP_129084009.1|	unclassified Arcobacter	0.981	1.06e-49
+ref|WP_137624056.1|	Campylobacter taeniopygiae	0.991	1.07e-49
+ref|WP_124134196.1|	Campylobacter hepaticus	0.991	1.08e-49
+ref|WP_137622396.1|	Campylobacter aviculae	0.991	1.18e-49
+ref|WP_087685656.1|	Campylobacter lari	0.991	1.26e-49
+ref|WP_095294046.1|	Helicobacter sp. 13S00482-2	0.981	1.3e-49
+ref|WP_099343079.1|	Malaciobacter molluscorum	0.981	1.34e-49
+ref|WP_057034915.1|	Campylobacter jejuni	0.991	1.43e-49
+ref|WP_320035689.1|	Halarcobacter sp.	0.991	1.46e-49
+ref|WP_034573418.1|	Helicobacter saguini	0.991	1.67e-49
+ref|WP_134238250.1|	Campylobacter sp. US33a	0.991	1.81e-49
+ref|WP_200415262.1|	Arcobacter sp. FWKO B	0.991	1.84e-49
+ref|WP_233032964.1|	Helicobacter kayseriensis	0.981	1.99e-49
+ref|WP_294877747.1|	Sulfurimonas sp. RIFOXYB12_FULL_35_9	1.000	2.19e-49
+ref|WP_104749827.1|	Helicobacter cynogastricus	0.991	2.2e-49
+ref|WP_128991651.1|	Arcobacter sp. CECT 8986	0.981	2.45e-49
+ref|WP_147555697.1|	Campylobacter volucris	0.991	2.54e-49
+ref|WP_011373481.1|	Sulfurimonas denitrificans	1.000	2.7e-49
+ref|WP_111968869.1|	Campylobacter hyointestinalis	0.991	3.06e-49
+ref|WP_013134250.1|	Arcobacter nitrofigilis	0.991	3.09e-49
+ref|WP_286348973.1|	Helicobacter sp. NHP21005	0.991	3.6e-49
+ref|WP_275756272.1|	Sulfurimonas sp. SAG-AH-194-C21	1.000	3.8e-49
+ref|WP_006656448.1|	Helicobacter canadensis	0.991	4.06e-49
+ref|WP_254577013.1|	Arcobacter roscoffensis	0.991	4.15e-49
+ref|WP_039667530.1|	Campylobacter sp. RM16704	0.991	4.85e-49
+ref|WP_002848398.1|	Campylobacter fetus	0.991	5.24e-49
+ref|WP_066360161.1|	Aliarcobacter cryaerophilus	0.991	5.46e-49
+ref|WP_291950350.1|	Campylobacter sp.	0.991	5.53e-49
+ref|WP_095268941.1|	Helicobacter sp. 13S00477-4	0.991	6.71e-49
+ref|WP_281346794.1|	Sulfurimonas indica	1.000	7e-49
+ref|WP_275716068.1|	Sulfurimonas sp. SAG-AH-194-L11	1.000	7.01e-49
+ref|WP_314521256.1|	uncultured Campylobacter sp.	0.991	7.04e-49
+ref|WP_107849458.1|	Campylobacter concisus	0.991	7.2e-49
+ref|WP_039650970.1|	Campylobacter insulaenigrae	0.991	7.77e-49
+ref|WP_082200404.1|	Campylobacter helveticus	0.991	8.03e-49
+ref|WP_034968794.1|	Campylobacter mucosalis	0.991	8.03e-49
