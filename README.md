@@ -123,10 +123,3 @@ Main output files:
 
 ![TrxA conservation plot](figures/trxa_conservation.png)
 
-## Limitations
-
-The dataset was selected from the highest-scoring BLAST hits and is enriched for proteins related to *H. pylori* TrxA. Therefore, the results do not represent all bacterial TrxA diversity.
-
-Homolog selection was based on sequence similarity and organism labels. Additional validation would be required to confidently distinguish TrxA from other thioredoxin paralogs.
-
-The conservation score represents the frequency of the most common amino acid at each reference position, excluding gaps and ambiguous residues.
