@@ -9,6 +9,7 @@ import csv
 alignment = AlignIO.read("data/processed/trxa_aligned.fasta", "fasta")
 
 reference = str(alignment[0].seq).replace("-", "")
+# Find the CGPC motif position in the ungapped reference sequence.
 motif_start = reference.find("CGPC") + 1
 
 print("Reference motif:", "CGPC")
@@ -31,7 +32,7 @@ motif_counts = {}
 with open("results/motif_summary.tsv", "w") as output:
     writer = csv.writer(output, delimiter="\t")
     writer.writerow(["accession", "motif"])
-
+    # Extract the four corresponding residues from each aligned sequence.
     for record in alignment:
         motif = ""
 
