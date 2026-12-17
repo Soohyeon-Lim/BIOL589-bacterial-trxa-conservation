@@ -12,7 +12,7 @@ seen = []
 
 for record in sequences:
     seq = str(record.seq)
-
+    # Keep the first occurrence of each unique amino acid sequence.
     if seq not in seen:
         seen.append(seq)
         unique.append(record)
@@ -29,7 +29,7 @@ print("\nCXXC motifs:")
 for record in unique:
     seq = str(record.seq)
     motifs = []
-
+    # Search for four-residue motifs with cysteine at both ends (CXXC).
     for i in range(len(seq) - 3):
         if seq[i] == "C" and seq[i + 3] == "C":
             motifs.append(seq[i:i + 4])
