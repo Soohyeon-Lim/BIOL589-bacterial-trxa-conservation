@@ -60,6 +60,12 @@ Wait until the SLURM job completes before proceeding.
 python scripts/03_check_blast.py
 python scripts/04_filter_blast.py
 ```
+The filtering criteria were:
+- E-value <= 1e-5
+- Query coverage >= 80%
+- One candidate per organism label
+- Maximum of 100 homolog candidates
+Candidates were selected in BLAST result order.
 
 ### 4. Retrieve protein sequences
 
