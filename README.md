@@ -30,6 +30,15 @@ The BLAST search uses the locally available RefSeq protein database:
 
 Users running this project elsewhere must provide their own BLAST protein database and update the database path in `scripts/02_run_blast.sh`.
 
+The project contains four main folders:
+- `scripts/`: Python and SLURM scripts.
+- `data/`: Input sequences and intermediate files.
+- `results/`: Analysis results.
+- `figures/`: Generated plots.
+
+Run all commands from the project root directory (the folder containing these four directories), not from `scripts/`.
+
+
 ## Input
 
 - `data/raw/trxA_native.fasta`: Native *H. pylori* TrxA reference sequence (AAD07874.1; 106 amino acids).
