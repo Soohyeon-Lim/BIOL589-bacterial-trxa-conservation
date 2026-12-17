@@ -1,3 +1,8 @@
+# Purpose: Examine conservation of the CGPC active-site motif.
+# Input: data/processed/trxa_aligned.fasta
+# Output: results/motif_summary.tsv
+# Extract residues corresponding to the reference CGPC motif from each sequence.
+
 from Bio import AlignIO
 import csv
 
