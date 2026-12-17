@@ -1,6 +1,7 @@
 # Calculate amino acid conservation at each reference position.
 # Input: MAFFT multiple sequence alignment in FASTA format.
 # Output: CSV file with conservation scores and sequence coverage.
+# Conservation = frequency of the most common amino acid.
 # Columns containing gaps in the reference are skipped.
 
 from Bio import AlignIO
