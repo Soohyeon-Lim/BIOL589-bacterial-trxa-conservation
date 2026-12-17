@@ -1,3 +1,8 @@
+# Purpose: Check protein sequence lengths, duplicates, and CXXC motifs.
+# Input: data/processed/selected_trxa.fasta
+# Output: data/processed/unique_trxa.fasta
+# Remove identical amino acid sequences before multiple sequence alignment.
+
 from Bio import SeqIO
 
 sequences = list(SeqIO.parse("data/processed/selected_trxa.fasta", "fasta"))
