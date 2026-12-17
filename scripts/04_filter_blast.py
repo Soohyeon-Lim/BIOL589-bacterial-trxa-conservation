@@ -16,7 +16,7 @@ with open("results/blast_results.tsv") as file:
         qend = int(columns[5])
         evalue = float(columns[8])
         title = columns[10]
-
+# Calculate how much of the 106-aa reference is covered by the BLAST hit.
         coverage = (qend - qstart + 1) / 106
 
         if "[" not in title or "]" not in title:
@@ -25,6 +25,7 @@ with open("results/blast_results.tsv") as file:
         organism = title.split("[")[-1].split("]")[0]
 
         if evalue <= 1e-5 and coverage >= 0.8:
+            # Keep only one candidate for each organism label.
             if organism not in species:
                 species.append(organism)
                 selected.append((accession, organism, coverage, evalue))
