@@ -23,9 +23,9 @@ module load conda-env/env.bio-py3.14.6
 module load blast_wise
 module load mafft/7.526
 ```
+The `conda-env/env.bio-py3.14.6` module includes Python and Biopython (`SeqIO` for FASTA file handling). Python scripts can be run directly from the command line.
 
 The BLAST search uses the locally available RefSeq protein database:
-
 `/data/lab/wisecaver/comp_toolkit/dbs/refseq_protein`
 
 Users running this project elsewhere must provide their own BLAST protein database and update the database path in `scripts/02_run_blast.sh`.
