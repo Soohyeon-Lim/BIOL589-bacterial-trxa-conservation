@@ -130,6 +130,6 @@ Main output files:
 ![TrxA conservation plot](figures/trxa_conservation.png)
 
 
-Limitation:
+- Limitation:
 The selected sequences are enriched for proteins closely related to H. pylori TrxA. Therefore, the results may not represent the full diversity of bacterial TrxA proteins.
 
