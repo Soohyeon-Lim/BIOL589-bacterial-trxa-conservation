@@ -1,4 +1,8 @@
-# Filter BLAST results for TrxA homolog candidates
+# Purpose: Select TrxA homolog candidates using BLAST filtering criteria.
+# Input: results/blast_results.tsv
+# Output: data/processed/selected_hits.tsv
+# Keep up to 100 candidates with E-value <= 1e-5 and query coverage >= 80%.
+# Retain only the first qualifying hit for each organism label.
 
 selected = []
 species = []
